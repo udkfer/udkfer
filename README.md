@@ -1,6 +1,10 @@
-### Hiii, I'm Luís Fernando<img src="https://media.giphy.com/media/fbSR0cD5tisRXeOdPa/giphy.gif?cid=ecf05e478e7zgopw3tydil0yclrmqeoji06ah44816nlji3x&ep=v1_stickers_search&rid=giphy.gif&ct=s" width="10%"></a>
 
-<img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=udkfer&bg_color=00000000&title_color=ffffff&icon_color=00ffff&text_color=808080&ring_color=00ff00&hide_border=true&show_icons=true&disable_animations=true&rank_icon=github"/> <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=udkfer&layout=compact&bg_color=00000000&title_color=ffffff&icon_color=00ff00&text_color=808080&hide_border=true&show_icons=true&disable_animations=true&size_weight=0.5&count_weight=0.5"/>
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=117325542" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=117325542&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @udkfer" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=117325542&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
 
 <b>&nbsp;Powered&nbsp;by&nbsp;:</b>
 <p align="left">
